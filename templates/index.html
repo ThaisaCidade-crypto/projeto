@@ -4,6 +4,102 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pedra, Papel e Tesoura</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: #f3e8ff;
+            text-align: center;
+            padding: 20px;
+            
+            /* Fundo roxo galáxia com estrelas feitas em CSS puro */
+            background-color: #130424;
+            background-image: 
+                radial-gradient(2px 2px at 20px 30px, #ffffff, rgba(0,0,0,0)),
+                radial-gradient(2px 2px at 40px 70px, #e9d5ff, rgba(0,0,0,0)),
+                radial-gradient(1.5px 1.5px at 90px 40px, #ffffff, rgba(0,0,0,0)),
+                radial-gradient(2px 2px at 160px 120px, #d8b4fe, rgba(0,0,0,0)),
+                radial-gradient(1px 1px at 230px 180px, #ffffff, rgba(0,0,0,0)),
+                radial-gradient(2.5px 2.5px at 280px 50px, #f3e8ff, rgba(0,0,0,0)),
+                radial-gradient(circle at 50% 0%, #3b0764 0%, #1e053a 55%, #0d021a 100%);
+            background-size: 320px 320px, 320px 320px, 320px 320px, 320px 320px, 320px 320px, 320px 320px, 100% 100%;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #e9d5ff;
+            text-shadow: 0 0 15px rgba(192, 132, 252, 0.8);
+            margin-bottom: 25px;
+            letter-spacing: 1px;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            color: #d8b4fe;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        p {
+            font-size: 1.15rem;
+            margin: 8px 0;
+        }
+
+        strong {
+            color: #c084fc;
+        }
+
+        form {
+            margin: 25px 0;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        button {
+            background: linear-gradient(135deg, #7e22ce, #581c87);
+            color: #ffffff;
+            border: 1px solid #a855f7;
+            padding: 12px 28px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 30px;
+            cursor: pointer;
+            box-shadow: 0 0 15px rgba(168, 85, 247, 0.4);
+            transition: all 0.25s ease;
+        }
+
+        button:hover {
+            background: linear-gradient(135deg, #9333ea, #6b21a8);
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 0 25px rgba(192, 132, 252, 0.8);
+        }
+
+        button:active {
+            transform: translateY(0) scale(0.98);
+        }
+
+        hr {
+            width: 100%;
+            max-width: 400px;
+            border: none;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #a855f7, transparent);
+            margin: 20px 0;
+        }
+    </style>
 </head>
 <body>
 
