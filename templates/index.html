@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedra, Papel e Tesoura</title>
+</head>
+<body>
+
+    <h1>Pedra, Papel e Tesoura</h1>
+
+    <h2>Placar</h2>
+    <p>Jogador: {{ score_jogador }}</p>
+    <p>Computador: {{ score_computador }}</p>
+
+    <form method="POST">
+        <button type="submit" name="jogada" value="pedra">Pedra</button>
+        <button type="submit" name="jogada" value="papel">Papel</button>
+        <button type="submit" name="jogada" value="tesoura">Tesoura</button>
+    </form>
+
+    <hr>
+
+    <p><strong>Sua jogada:</strong> {{ jogador }}</p>
+    <p><strong>Computador:</strong> {{ computador }}</p>
+    <p><strong>Resultado:</strong> {{ resultado }}</p>
+
+</body>
+</html>
